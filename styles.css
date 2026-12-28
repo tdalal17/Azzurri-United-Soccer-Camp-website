@@ -1563,3 +1563,39 @@ footer:before {
         padding: 20px;
     }
 }
+/* Phone-only home section fix */
+@media (max-width: 768px) {
+    .hero {
+        display: block;
+        padding: 0;
+        background: var(--secondary-blue);
+    }
+
+    .hero-background {
+        position: static;
+        height: auto;
+    }
+
+    .hero-bg-image {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .hero-overlay {
+        display: none;
+    }
+
+    .hero-content {
+        padding-top: 25px;
+        padding-bottom: 35px;
+    }
+
+    .hero-main {
+        min-height: 0;
+    }
+
+    .hero-text {
+        max-width: 100%;
+    }
+}
