@@ -1599,3 +1599,17 @@ footer:before {
         max-width: 100%;
     }
 }
+/* Phone-only photo zoom */
+@media (max-width: 768px) {
+    .hero-background {
+        aspect-ratio: 1 / 1;
+        overflow: hidden;
+    }
+
+    .hero-bg-image {
+        width: 195%;
+        max-width: none;
+        margin-left: -80%;
+        margin-top: -30%;
+    }
+}
